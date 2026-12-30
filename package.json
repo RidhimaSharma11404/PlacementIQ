@@ -1,0 +1,26 @@
+{
+  "name": "placement-intelligence-platform",
+  "version": "1.0.0",
+  "description": "Full-stack Placement Intelligence Platform in Node.js featuring JWT auth, resume-JD matching, aptitude & CS assessments, coding test runner, readiness prediction, and analytics.",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "nodejs",
+    "placement-prep",
+    "jwt",
+    "rest-api",
+    "sqlite",
+    "postgresql",
+    "resume-analyzer",
+    "coding-assessment"
+  ],
+  "license": "MIT"
+}

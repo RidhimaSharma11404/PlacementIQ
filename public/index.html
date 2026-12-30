@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlacementIQ — Placement Intelligence Platform</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <!-- Auth Gate -->
+    <div id="authScreen" class="auth-shell">
+      <div class="auth-card">
+        <div class="brand auth-brand">
+          <div class="logo-mark">PQ</div>
+          <div>
+            <h1>PlacementIQ</h1>
+            <span>Placement Intelligence Platform</span>
+          </div>
+        </div>
+        <p class="auth-tagline">
+          Analyze your resume against job descriptions, practice coding &amp; CS assessments, and track your real-time placement readiness score.
+        </p>
+
+        <div class="auth-tabs">
+          <button class="auth-tab active" data-auth-mode="login">Sign In</button>
+          <button class="auth-tab" data-auth-mode="register">Create Account</button>
+        </div>
+
+        <form id="authForm" class="auth-form">
+          <div class="form-row hidden" id="nameField">
+            <label for="authName">Full Name</label>
+            <input id="authName" class="input" type="text" placeholder="Aarav Sharma" />
+          </div>
+          <div class="form-row">
+            <label for="authEmail">Email</label>
+            <input id="authEmail" class="input" type="email" placeholder="you@college.edu" required />
+          </div>
+          <div class="form-row">
+            <label for="authPassword">Password</label>
+            <input id="authPassword" class="input" type="password" placeholder="Min 8 characters" required />
+          </div>
+          <div class="form-row hidden" id="roleField">
+            <label for="authTargetRole">Target Role</label>
+            <input id="authTargetRole" class="input" type="text" value="Software Development Engineer" />
+          </div>
+
+          <div id="authError" class="alert-error hidden"></div>
+          <button type="submit" class="btn btn-primary btn-block" id="authSubmitBtn">Sign In</button>
+        </form>
+
+        <div class="auth-divider"><span>or explore instantly</span></div>
+        <button class="btn btn-secondary btn-block" id="demoLoginBtn">
+          Continue as Demo Student (Aarav)
+        </button>
+      </div>
+    </div>
+
+    <!-- Main App Shell -->
+    <div id="appShell" class="app-shell hidden">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="logo-mark">PQ</div>
+          <div>
+            <h1>PlacementIQ</h1>
+            <span class="subtitle">Node.js &middot; REST &middot; JWT</span>
+          </div>
+        </div>
+
+        <nav class="nav" id="mainNav">
+          <button class="nav-item active" data-view="overview">Overview &amp; Readiness</button>
+          <button class="nav-item" data-view="resume">Resume &amp; JD Match</button>
+          <button class="nav-item" data-view="coding">Coding Assessment</button>
+          <button class="nav-item" data-view="assessments">Aptitude &amp; CS Tests</button>
+          <button class="nav-item" data-view="history">Attempt History</button>
+        </nav>
+
+        <div class="sidebar-user">
+          <div class="user-info">
+            <strong id="sidebarUserName">Student</strong>
+            <span id="sidebarUserRole">SDE</span>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="logoutBtn">Logout</button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <!-- View: Overview -->
+        <section id="view-overview" class="view active"></section>
+        <!-- View: Resume Analyzer -->
+        <section id="view-resume" class="view"></section>
+        <!-- View: Coding Assessment -->
+        <section id="view-coding" class="view"></section>
+        <!-- View: Aptitude & CS -->
+        <section id="view-assessments" class="view"></section>
+        <!-- View: History -->
+        <section id="view-history" class="view"></section>
+      </main>
+    </div>
+
+    <div id="toastContainer" class="toast-container"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
