@@ -1,5 +1,7 @@
 # PlacementIQ — Placement Intelligence Platform (Node.js)
 
+**Live Demo:** https://placement-iq-r3dc.onrender.com
+
 A full-stack **Placement Preparation & Intelligence Platform** built in modular **Node.js (v22.5+/v24)** with **zero external runtime dependencies**.
 
 It covers the complete placement prep loop: **JWT authentication**, **resume upload & job-description skill matching**, **aptitude & CS fundamentals assessments**, **coding evaluation with an isolated JS test runner**, **attempt tracking**, and a **weighted placement readiness predictor** with personalized analytics.
