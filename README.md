@@ -21,6 +21,8 @@ flowchart LR
 
 ## Quick Start
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/RidhimaSharma11404/PlacementIQ)
+
 No `npm install` needed — runs immediately on Node.js 22.5+ / 24.
 
 ```bash

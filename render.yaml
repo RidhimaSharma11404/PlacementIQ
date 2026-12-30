@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: placement-iq
+    runtime: docker
+    plan: free
+    region: oregon
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: "0.0.0.0"
+      - key: DB_PATH
+        value: "/tmp/placement.sqlite"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: LOG_LEVEL
+        value: "info"
